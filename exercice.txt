@@ -1,0 +1,9 @@
+Bon courage pour remplir le code dans le fichier note_de_frais.txt
+
+Indications : 
+	- est ce que tu as réccupérer l'exercice sur ton ordinateur ?
+	- https://console.groq.com/docs/vision
+	- wrap le script dans une fonction adéquate
+	- télécharge une image dans le repertoire de projet
+	- Est ce que ton agent un prompt system ?? où est ce qu'il est rédigé ?
+	- excécute le code. Pouquoi ça ne marche pas ? (lis le message d'erreur) implémente un correctif

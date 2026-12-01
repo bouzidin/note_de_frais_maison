@@ -18,7 +18,7 @@ def ask_llm(user_interaction):
         messages=[
             {
                 "role": "system",
-                "content": read_file(file_path="./prompt_system.txt")            
+                "content": read_file(file_path="./prompts_system/llm.txt")            
             },
 
             {
