@@ -1,2 +1,5 @@
 groq
 dotenv
+openpyxl
+tkinterdnd2
+PyMuPDF

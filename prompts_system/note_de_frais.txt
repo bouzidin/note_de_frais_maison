@@ -17,7 +17,7 @@ Règles :
 Format de sortie :
 {
   "nom commerce": "",
-  "adresse": ""
+  "adresse": "",
   "montant_total_ht": "",
   "montant_total_ttc": ""
 }
