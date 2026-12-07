@@ -3,4 +3,3 @@ python-dotenv
 openpyxl
 PyMuPDF
 streamlit
-pandas

@@ -21,7 +21,7 @@ Le glisser-déposer de la version bureau dépend de `tkinterdnd2` (à installer 
 streamlit run app.py
 ```
 
-En local, la clé est lue dans `.env` (ou `.streamlit/secrets.toml`).
+En local, la clé est lue dans `.streamlit/secrets.toml` ou dans la variable d'environnement `GROQ_KEY`.
 
 ### Déploiement sur Streamlit Cloud
 
