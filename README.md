@@ -12,3 +12,24 @@ python note_de_frais.py
 ```
 
 Le glisser-déposer dépend de `tkinterdnd2`. Le bouton « Ajouter des factures » reste disponible si cette extension ne peut pas être chargée. Les PDF sont rendus en images avec PyMuPDF avant analyse.
+
+## Version web (Streamlit)
+
+`app.py` propose la même fonctionnalité dans le navigateur : téléversement de plusieurs factures, analyse, correction des valeurs dans le tableau, puis téléchargement du fichier Excel.
+
+```powershell
+streamlit run app.py
+```
+
+En local, la clé est lue dans `.env` (ou `.streamlit/secrets.toml`).
+
+### Déploiement sur Streamlit Cloud
+
+1. Poussez le dépôt sur GitHub.
+2. Sur [share.streamlit.io](https://share.streamlit.io), créez une application avec `app.py` comme point d'entrée.
+3. Dans *Settings → Secrets*, ajoutez :
+
+   ```toml
+   GROQ_KEY = "votre_cle_groq"
+   # GROQ_MODEL = "qwen/qwen3.8-27b"  # optionnel
+   ```
