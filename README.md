@@ -11,7 +11,7 @@ pip install -r requirements.txt
 python note_de_frais.py
 ```
 
-Le glisser-déposer dépend de `tkinterdnd2`. Le bouton « Ajouter des factures » reste disponible si cette extension ne peut pas être chargée. Les PDF sont rendus en images avec PyMuPDF avant analyse.
+Le glisser-déposer de la version bureau dépend de `tkinterdnd2` (à installer séparément : `pip install tkinterdnd2`, non inclus dans `requirements.txt` car inutile sur Streamlit Cloud). Le bouton « Ajouter des factures » reste disponible si cette extension ne peut pas être chargée. Les PDF sont rendus en images avec PyMuPDF avant analyse.
 
 ## Version web (Streamlit)
 

@@ -1,7 +1,6 @@
 groq
-dotenv
+python-dotenv
 openpyxl
-tkinterdnd2
 PyMuPDF
 streamlit
 pandas
